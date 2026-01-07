@@ -1,0 +1,5 @@
+opencv-python
+ultralytics
+wlkata-mirobot
+pyserial
+requests
